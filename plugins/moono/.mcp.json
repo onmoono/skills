@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "moono": {
+      "type": "http",
+      "url": "https://onmoono.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "moono",
+  "version": "0.1.0",
+  "description": "The moono-design skill and the Moono MCP: research real crypto app screens, flows and terms before you design, build or review.",
+  "author": {
+    "name": "Moono",
+    "url": "https://onmoono.com"
+  },
+  "homepage": "https://onmoono.com/mcp/setup",
+  "repository": "https://github.com/onmoono/skills",
+  "keywords": [
+    "crypto",
+    "web3",
+    "design",
+    "ui",
+    "mcp"
+  ],
+  "license": "MIT"
+}

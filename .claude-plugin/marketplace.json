@@ -1,0 +1,12 @@
+{
+  "name": "onmoono",
+  "owner": { "name": "Moono", "url": "https://onmoono.com" },
+  "description": "Skills for designing crypto and web3 apps with Moono's library of real app screens, flows and glossary.",
+  "plugins": [
+    {
+      "name": "moono",
+      "source": "./plugins/moono",
+      "description": "The moono-design skill and the Moono MCP: research real crypto app screens, flows and terms before you design, build or review."
+    }
+  ]
+}
